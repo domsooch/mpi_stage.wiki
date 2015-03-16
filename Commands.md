@@ -11,8 +11,6 @@
 add_tag  [JSon](Types#JSon)  Expr
 
 add_tag|DESCBODY
-add_tag  [JSon](Types#JSon)  Expr
-
 
 ```Cpp
  //test_add_tag.inp 
@@ -23,7 +21,6 @@ add_tag  [JSon](Types#JSon)  Expr
 */
 
 
-
 ``` 
 
 ___
@@ -32,8 +29,6 @@ ___
 after program } Expr
 
 after|DESCBODY
-after program } Expr
-
 
 ```Cpp
  //test_after.inp 
@@ -44,7 +39,6 @@ after program } Expr
 */
 
 
-
 ``` 
 
 ___
@@ -53,8 +47,6 @@ ___
 alias ID  [SafeOrKeep](Types#SafeOrKeep)  ID
 
 alias|DESCBODY
-alias ID  [SafeOrKeep](Types#SafeOrKeep)  ID
-
 
 ```Cpp
  //test_alias.inp 
@@ -65,7 +57,6 @@ alias ID  [SafeOrKeep](Types#SafeOrKeep)  ID
 */
 
 
-
 ``` 
 
 ___
@@ -74,8 +65,6 @@ ___
 all_except|PROTOTYPE
 
 all_except|DESCBODY
-all_except|PROTOTYPE
-
 
 ```Cpp
  //test_all_except.inp 
@@ -86,7 +75,6 @@ all_except|PROTOTYPE
 */
 
 
-
 ``` 
 
 ___
@@ -95,8 +83,6 @@ ___
 append_tag|PROTOTYPE
 
 append_tag|DESCBODY
-append_tag|PROTOTYPE
-
 
 ```Cpp
  //test_append_tag.inp 
@@ -107,7 +93,6 @@ append_tag|PROTOTYPE
 */
 
 
-
 ``` 
 
 ___
@@ -116,8 +101,6 @@ ___
 as_file|PROTOTYPE
 
 as_file|DESCBODY
-as_file|PROTOTYPE
-
 
 ```Cpp
  //test_as_file.inp 
@@ -128,17 +111,14 @@ as_file|PROTOTYPE
 */
 
 
-
 ``` 
 
 ___
 ## balance:
 
-balance  [_Expr](Types#_Expr) 
+balance  [_Expr](Types#_Expr)
 
 balance|DESCBODY
-balance  [_Expr](Types#_Expr) 
-
 
 ```Cpp
  //test_balance.inp 
@@ -149,7 +129,6 @@ balance  [_Expr](Types#_Expr)
 */
 
 
-
 ``` 
 
 ___
@@ -158,8 +137,6 @@ ___
 bigendian_project [  [ [AttrList](Types#AttrList) 2](Types# [AttrList](Types#AttrList) 2)  ] Expr
 
 bigendian_project|DESCBODY
-bigendian_project [  [ [AttrList](Types#AttrList) 2](Types# [AttrList](Types#AttrList) 2)  ] Expr
-
 
 ```Cpp
  //test_bigendian_project.inp 
@@ -170,21 +147,18 @@ bigendian_project [  [ [AttrList](Types#AttrList) 2](Types# [AttrList](Types#Att
 */
 
 
-
 ``` 
 
 ___
 ## blob:
 
 blob ID STRING_CONST  [BlobBody](Types#BlobBody) 
+
 blob ID STRING_CONST STRING_CONST  [BlobBody](Types#BlobBody) 
-blob ID  [BlobBody](Types#BlobBody) 
+
+blob ID  [BlobBody](Types#BlobBody)
 
 blob|DESCBODY
-blob ID STRING_CONST  [BlobBody](Types#BlobBody) 
-blob ID STRING_CONST STRING_CONST  [BlobBody](Types#BlobBody) 
-blob ID  [BlobBody](Types#BlobBody) 
-
 
 ```Cpp
  //test_blob.inp 
@@ -197,19 +171,16 @@ blob ID  [BlobBody](Types#BlobBody)
 */
 
 
-
 ``` 
 
 ___
 ## closure:
 
 closure  [_Expr](Types#_Expr) 
-closure [ NUMBER_CONST ]  [_Expr](Types#_Expr) 
+
+closure [ NUMBER_CONST ]  [_Expr](Types#_Expr)
 
 closure|DESCBODY
-closure  [_Expr](Types#_Expr) 
-closure [ NUMBER_CONST ]  [_Expr](Types#_Expr) 
-
 
 ```Cpp
  //test_closure.inp 
@@ -221,19 +192,16 @@ closure [ NUMBER_CONST ]  [_Expr](Types#_Expr)
 */
 
 
-
 ``` 
 
 ___
 ## cluster_sort:
 
 [Hash_buckets](Types#Hash_buckets) cluster_sort [  [IdList](Types#IdList)  ] [  [IdList](Types#IdList)  ]  [_Expr](Types#_Expr) 
-[Hash_buckets](Types#Hash_buckets) cluster_sort [  [IdList](Types#IdList)  ] ID  [_Expr](Types#_Expr) 
+
+[Hash_buckets](Types#Hash_buckets) cluster_sort [  [IdList](Types#IdList)  ] ID  [_Expr](Types#_Expr)
 
 cluster_sort|DESCBODY
-[Hash_buckets](Types#Hash_buckets) cluster_sort [  [IdList](Types#IdList)  ] [  [IdList](Types#IdList)  ]  [_Expr](Types#_Expr) 
-[Hash_buckets](Types#Hash_buckets) cluster_sort [  [IdList](Types#IdList)  ] ID  [_Expr](Types#_Expr) 
-
 
 ```Cpp
  //test_cluster_sort.inp 
@@ -245,17 +213,14 @@ Prototype:
 */
 
 
-
 ``` 
 
 ___
 ## compute:
 
-[Hash_buckets](Types#Hash_buckets) compute [  [ [IdList](Types#IdList) Plus](Types# [IdList](Types#IdList) Plus)  ] [  [ [AttrList](Types#AttrList) 3](Types# [AttrList](Types#AttrList) 3)  ]  [_Expr](Types#_Expr) 
+[Hash_buckets](Types#Hash_buckets) compute [  [ [IdList](Types#IdList) Plus](Types# [IdList](Types#IdList) Plus)  ] [  [ [AttrList](Types#AttrList) 3](Types# [AttrList](Types#AttrList) 3)  ]  [_Expr](Types#_Expr)
 
 compute|DESCBODY
-[Hash_buckets](Types#Hash_buckets) compute [  [ [IdList](Types#IdList) Plus](Types# [IdList](Types#IdList) Plus)  ] [  [ [AttrList](Types#AttrList) 3](Types# [AttrList](Types#AttrList) 3)  ]  [_Expr](Types#_Expr) 
-
 
 ```Cpp
  //test_compute.inp 
@@ -266,7 +231,6 @@ Prototype:
 */
 
 
-
 ``` 
 
 ___
@@ -275,8 +239,6 @@ ___
 count|PROTOTYPE
 
 count|DESCBODY
-count|PROTOTYPE
-
 
 ```Cpp
  //test_count.inp 
@@ -287,7 +249,6 @@ count|PROTOTYPE
 */
 
 
-
 ``` 
 
 ___
@@ -296,8 +257,6 @@ ___
 csv_file ID STRING_CONST [  [Opt [IdList](Types#IdList) ](Types#Opt [IdList](Types#IdList) )  ] (  [FieldList](Types#FieldList)  )
 
 csv_file|DESCBODY
-csv_file ID STRING_CONST [  [Opt [IdList](Types#IdList) ](Types#Opt [IdList](Types#IdList) )  ] (  [FieldList](Types#FieldList)  )
-
 
 ```Cpp
  //test_csv_file.inp 
@@ -308,19 +267,16 @@ csv_file ID STRING_CONST [  [Opt [IdList](Types#IdList) ](Types#Opt [IdList](Typ
 */
 
 
-
 ``` 
 
 ___
 ## dedupe:
 
 [Hash_buckets](Types#Hash_buckets) dedupe  [_Expr](Types#_Expr) 
-[Hash_buckets](Types#Hash_buckets) dedupe [  [ [IdList](Types#IdList) Plus](Types# [IdList](Types#IdList) Plus)  ]  [_Expr](Types#_Expr) 
+
+[Hash_buckets](Types#Hash_buckets) dedupe [  [ [IdList](Types#IdList) Plus](Types# [IdList](Types#IdList) Plus)  ]  [_Expr](Types#_Expr)
 
 dedupe|DESCBODY
-[Hash_buckets](Types#Hash_buckets) dedupe  [_Expr](Types#_Expr) 
-[Hash_buckets](Types#Hash_buckets) dedupe [  [ [IdList](Types#IdList) Plus](Types# [IdList](Types#IdList) Plus)  ]  [_Expr](Types#_Expr) 
-
 
 ```Cpp
  //test_dedupe.inp 
@@ -332,17 +288,14 @@ Prototype:
 */
 
 
-
 ``` 
 
 ___
 ## dedupe2:
 
-[Hash_buckets](Types#Hash_buckets) dedupe2 [  [ [IdList](Types#IdList) Plus](Types# [IdList](Types#IdList) Plus)  ]  [_Expr](Types#_Expr) 
+[Hash_buckets](Types#Hash_buckets) dedupe2 [  [ [IdList](Types#IdList) Plus](Types# [IdList](Types#IdList) Plus)  ]  [_Expr](Types#_Expr)
 
 dedupe2|DESCBODY
-[Hash_buckets](Types#Hash_buckets) dedupe2 [  [ [IdList](Types#IdList) Plus](Types# [IdList](Types#IdList) Plus)  ]  [_Expr](Types#_Expr) 
-
 
 ```Cpp
  //test_dedupe2.inp 
@@ -353,17 +306,14 @@ Prototype:
 */
 
 
-
 ``` 
 
 ___
 ## dedupe_max:
 
-[Hash_buckets](Types#Hash_buckets) dedupe_max [  [ [IdList](Types#IdList) Plus](Types# [IdList](Types#IdList) Plus)  ] [  [IdList](Types#IdList)  ]  [_Expr](Types#_Expr) 
+[Hash_buckets](Types#Hash_buckets) dedupe_max [  [ [IdList](Types#IdList) Plus](Types# [IdList](Types#IdList) Plus)  ] [  [IdList](Types#IdList)  ]  [_Expr](Types#_Expr)
 
 dedupe_max|DESCBODY
-[Hash_buckets](Types#Hash_buckets) dedupe_max [  [ [IdList](Types#IdList) Plus](Types# [IdList](Types#IdList) Plus)  ] [  [IdList](Types#IdList)  ]  [_Expr](Types#_Expr) 
-
 
 ```Cpp
  //test_dedupe_max.inp 
@@ -374,17 +324,14 @@ Prototype:
 */
 
 
-
 ``` 
 
 ___
 ## dedupe_min:
 
-[Hash_buckets](Types#Hash_buckets) dedupe_min [  [ [IdList](Types#IdList) Plus](Types# [IdList](Types#IdList) Plus)  ] [  [IdList](Types#IdList)  ]  [_Expr](Types#_Expr) 
+[Hash_buckets](Types#Hash_buckets) dedupe_min [  [ [IdList](Types#IdList) Plus](Types# [IdList](Types#IdList) Plus)  ] [  [IdList](Types#IdList)  ]  [_Expr](Types#_Expr)
 
 dedupe_min|DESCBODY
-[Hash_buckets](Types#Hash_buckets) dedupe_min [  [ [IdList](Types#IdList) Plus](Types# [IdList](Types#IdList) Plus)  ] [  [IdList](Types#IdList)  ]  [_Expr](Types#_Expr) 
-
 
 ```Cpp
  //test_dedupe_min.inp 
@@ -395,7 +342,6 @@ Prototype:
 */
 
 
-
 ``` 
 
 ___
@@ -404,8 +350,6 @@ ___
 default|PROTOTYPE
 
 default|DESCBODY
-default|PROTOTYPE
-
 
 ```Cpp
  //test_default.inp 
@@ -416,7 +360,6 @@ default|PROTOTYPE
 */
 
 
-
 ``` 
 
 ___
@@ -425,8 +368,6 @@ ___
 edit_dist|PROTOTYPE
 
 edit_dist|DESCBODY
-edit_dist|PROTOTYPE
-
 
 ```Cpp
  //test_edit_dist.inp 
@@ -437,25 +378,22 @@ edit_dist|PROTOTYPE
 */
 
 
-
 ``` 
 
 ___
 ## embed:
 
 embed _FILE ID [  [Opt [IdList](Types#IdList) ](Types#Opt [IdList](Types#IdList) )  ] (  [FieldList](Types#FieldList)  )
+
 embed _FILE  [ALIAS_ID](Types#ALIAS_ID)  AS_FILE  [ID_T](Types#ID_T) 
+
 embed _FILE  [ALIAS_ID](Types#ALIAS_ID)  AS_FILE  [ID_T](Types#ID_T)  (  [ [AttrList](Types#AttrList) 4](Types# [AttrList](Types#AttrList) 4)  )
+
 embed _FILE  [ALIAS_ID](Types#ALIAS_ID)  (  [ [ [AttrList](Types#AttrList) 4](Types# [AttrList](Types#AttrList) 4) List](Types# [ [AttrList](Types#AttrList) 4](Types# [AttrList](Types#AttrList) 4) List)  )
+
 embed STRING_CONST
 
 embed|DESCBODY
-embed _FILE ID [  [Opt [IdList](Types#IdList) ](Types#Opt [IdList](Types#IdList) )  ] (  [FieldList](Types#FieldList)  )
-embed _FILE  [ALIAS_ID](Types#ALIAS_ID)  AS_FILE  [ID_T](Types#ID_T) 
-embed _FILE  [ALIAS_ID](Types#ALIAS_ID)  AS_FILE  [ID_T](Types#ID_T)  (  [ [AttrList](Types#AttrList) 4](Types# [AttrList](Types#AttrList) 4)  )
-embed _FILE  [ALIAS_ID](Types#ALIAS_ID)  (  [ [ [AttrList](Types#AttrList) 4](Types# [AttrList](Types#AttrList) 4) List](Types# [ [AttrList](Types#AttrList) 4](Types# [AttrList](Types#AttrList) 4) List)  )
-embed STRING_CONST
-
 
 ```Cpp
  //test_embed.inp 
@@ -470,7 +408,6 @@ embed STRING_CONST
 */
 
 
-
 ``` 
 
 ___
@@ -479,8 +416,6 @@ ___
 embed_execute STRING_CONST
 
 embed_execute|DESCBODY
-embed_execute STRING_CONST
-
 
 ```Cpp
  //test_embed_execute.inp 
@@ -491,7 +426,6 @@ embed_execute STRING_CONST
 */
 
 
-
 ``` 
 
 ___
@@ -500,8 +434,6 @@ ___
 embed_execute_end STRING_CONST
 
 embed_execute_end|DESCBODY
-embed_execute_end STRING_CONST
-
 
 ```Cpp
  //test_embed_execute_end.inp 
@@ -512,7 +444,6 @@ embed_execute_end STRING_CONST
 */
 
 
-
 ``` 
 
 ___
@@ -521,8 +452,6 @@ ___
 end|PROTOTYPE
 
 end|DESCBODY
-end|PROTOTYPE
-
 
 ```Cpp
  //test_end.inp 
@@ -533,19 +462,16 @@ end|PROTOTYPE
 */
 
 
-
 ``` 
 
 ___
 ## erase:
 
 erase  [StringConsts](Types#StringConsts) 
-erase  [IdList](Types#IdList) 
+
+erase  [IdList](Types#IdList)
 
 erase|DESCBODY
-erase  [StringConsts](Types#StringConsts) 
-erase  [IdList](Types#IdList) 
-
 
 ```Cpp
  //test_erase.inp 
@@ -557,7 +483,6 @@ erase  [IdList](Types#IdList)
 */
 
 
-
 ``` 
 
 ___
@@ -566,8 +491,6 @@ ___
 exclude [  [AttrList](Types#AttrList)  ] Expr
 
 exclude|DESCBODY
-exclude [  [AttrList](Types#AttrList)  ] Expr
-
 
 ```Cpp
  //test_exclude.inp 
@@ -578,7 +501,6 @@ exclude [  [AttrList](Types#AttrList)  ] Expr
 */
 
 
-
 ``` 
 
 ___
@@ -587,8 +509,6 @@ ___
 export_result STRING_CONST Query
 
 export_result|DESCBODY
-export_result STRING_CONST Query
-
 
 ```Cpp
  //test_export_result.inp 
@@ -599,7 +519,6 @@ export_result STRING_CONST Query
 */
 
 
-
 ``` 
 
 ___
@@ -608,8 +527,6 @@ ___
 _fail|PROTOTYPE
 
 _fail|DESCBODY
-_fail|PROTOTYPE
-
 
 ```Cpp
  //test__fail.inp 
@@ -620,7 +537,6 @@ _fail|PROTOTYPE
 */
 
 
-
 ``` 
 
 ___
@@ -629,8 +545,6 @@ ___
 field_colon|PROTOTYPE
 
 field_colon|DESCBODY
-field_colon|PROTOTYPE
-
 
 ```Cpp
  //test_field_colon.inp 
@@ -641,19 +555,16 @@ field_colon|PROTOTYPE
 */
 
 
-
 ``` 
 
 ___
 ## _file:
 
 _file ID STRING_CONST [  [Opt [IdList](Types#IdList) ](Types#Opt [IdList](Types#IdList) )  ] (  [FieldList](Types#FieldList)  )  [InitalizeFile](Types#InitalizeFile) 
-_file ID [  [Opt [IdList](Types#IdList) ](Types#Opt [IdList](Types#IdList) )  ] (  [FieldList](Types#FieldList)  )  [InitalizeFile](Types#InitalizeFile) 
+
+_file ID [  [Opt [IdList](Types#IdList) ](Types#Opt [IdList](Types#IdList) )  ] (  [FieldList](Types#FieldList)  )  [InitalizeFile](Types#InitalizeFile)
 
 _file|DESCBODY
-_file ID STRING_CONST [  [Opt [IdList](Types#IdList) ](Types#Opt [IdList](Types#IdList) )  ] (  [FieldList](Types#FieldList)  )  [InitalizeFile](Types#InitalizeFile) 
-_file ID [  [Opt [IdList](Types#IdList) ](Types#Opt [IdList](Types#IdList) )  ] (  [FieldList](Types#FieldList)  )  [InitalizeFile](Types#InitalizeFile) 
-
 
 ```Cpp
  //test__file.inp 
@@ -665,19 +576,16 @@ _file ID [  [Opt [IdList](Types#IdList) ](Types#Opt [IdList](Types#IdList) )  ] 
 */
 
 
-
 ``` 
 
 ___
 ## file_attribute:
 
 file_attribute ID [ NUMBER_CONST ]
+
 file_attribute [  [Condition](Types#Condition)  ]
 
 file_attribute|DESCBODY
-file_attribute ID [ NUMBER_CONST ]
-file_attribute [  [Condition](Types#Condition)  ]
-
 
 ```Cpp
  //test_file_attribute.inp 
@@ -689,19 +597,16 @@ file_attribute [  [Condition](Types#Condition)  ]
 */
 
 
-
 ``` 
 
 ___
 ## frequecy:
 
 [Hash_buckets](Types#Hash_buckets) frequecy  [_Expr](Types#_Expr) 
-[Hash_buckets](Types#Hash_buckets) frequecy [  [ [IdList](Types#IdList) Plus](Types# [IdList](Types#IdList) Plus)  ]  [_Expr](Types#_Expr) 
+
+[Hash_buckets](Types#Hash_buckets) frequecy [  [ [IdList](Types#IdList) Plus](Types# [IdList](Types#IdList) Plus)  ]  [_Expr](Types#_Expr)
 
 frequecy|DESCBODY
-[Hash_buckets](Types#Hash_buckets) frequecy  [_Expr](Types#_Expr) 
-[Hash_buckets](Types#Hash_buckets) frequecy [  [ [IdList](Types#IdList) Plus](Types# [IdList](Types#IdList) Plus)  ]  [_Expr](Types#_Expr) 
-
 
 ```Cpp
  //test_frequecy.inp 
@@ -713,7 +618,6 @@ Prototype:
 */
 
 
-
 ``` 
 
 ___
@@ -722,8 +626,6 @@ ___
 function ID (  [IdList](Types#IdList)  ) STRING_CONST
 
 function|DESCBODY
-function ID (  [IdList](Types#IdList)  ) STRING_CONST
-
 
 ```Cpp
  //test_function.inp 
@@ -734,7 +636,6 @@ function ID (  [IdList](Types#IdList)  ) STRING_CONST
 */
 
 
-
 ``` 
 
 ___
@@ -743,8 +644,6 @@ ___
 _generate|PROTOTYPE
 
 _generate|DESCBODY
-_generate|PROTOTYPE
-
 
 ```Cpp
  //test__generate.inp 
@@ -755,7 +654,6 @@ _generate|PROTOTYPE
 */
 
 
-
 ``` 
 
 ___
@@ -764,8 +662,6 @@ ___
 gram [ NUMBER_CONST ,  [IdList](Types#IdList)  ] [  [IdList](Types#IdList)  ]
 
 gram|DESCBODY
-gram [ NUMBER_CONST ,  [IdList](Types#IdList)  ] [  [IdList](Types#IdList)  ]
-
 
 ```Cpp
  //test_gram.inp 
@@ -776,19 +672,16 @@ gram [ NUMBER_CONST ,  [IdList](Types#IdList)  ] [  [IdList](Types#IdList)  ]
 */
 
 
-
 ``` 
 
 ___
 ## group_sequence:
 
 [Hash_buckets](Types#Hash_buckets) group_sequence [  [ [AttrList](Types#AttrList) 2](Types# [AttrList](Types#AttrList) 2)  ] ID [  [ [IdList](Types#IdList) Plus](Types# [IdList](Types#IdList) Plus)  ]  [_Expr](Types#_Expr) 
-[Hash_buckets](Types#Hash_buckets) group_sequence [  [ [AttrList](Types#AttrList) 2](Types# [AttrList](Types#AttrList) 2)  ] ID [  [ [IdList](Types#IdList) Plus](Types# [IdList](Types#IdList) Plus)  ] [  [ [ [IdList](Types#IdList) S](Types# [IdList](Types#IdList) S) Ex](Types# [ [IdList](Types#IdList) S](Types# [IdList](Types#IdList) S) Ex)  ]  [_Expr](Types#_Expr) 
+
+[Hash_buckets](Types#Hash_buckets) group_sequence [  [ [AttrList](Types#AttrList) 2](Types# [AttrList](Types#AttrList) 2)  ] ID [  [ [IdList](Types#IdList) Plus](Types# [IdList](Types#IdList) Plus)  ] [  [ [ [IdList](Types#IdList) S](Types# [IdList](Types#IdList) S) Ex](Types# [ [IdList](Types#IdList) S](Types# [IdList](Types#IdList) S) Ex)  ]  [_Expr](Types#_Expr)
 
 group_sequence|DESCBODY
-[Hash_buckets](Types#Hash_buckets) group_sequence [  [ [AttrList](Types#AttrList) 2](Types# [AttrList](Types#AttrList) 2)  ] ID [  [ [IdList](Types#IdList) Plus](Types# [IdList](Types#IdList) Plus)  ]  [_Expr](Types#_Expr) 
-[Hash_buckets](Types#Hash_buckets) group_sequence [  [ [AttrList](Types#AttrList) 2](Types# [AttrList](Types#AttrList) 2)  ] ID [  [ [IdList](Types#IdList) Plus](Types# [IdList](Types#IdList) Plus)  ] [  [ [ [IdList](Types#IdList) S](Types# [IdList](Types#IdList) S) Ex](Types# [ [IdList](Types#IdList) S](Types# [IdList](Types#IdList) S) Ex)  ]  [_Expr](Types#_Expr) 
-
 
 ```Cpp
  //test_group_sequence.inp 
@@ -800,7 +693,6 @@ Prototype:
 */
 
 
-
 ``` 
 
 ___
@@ -809,8 +701,6 @@ ___
 hash|PROTOTYPE
 
 hash|DESCBODY
-hash|PROTOTYPE
-
 
 ```Cpp
  //test_hash.inp 
@@ -821,7 +711,6 @@ hash|PROTOTYPE
 */
 
 
-
 ``` 
 
 ___
@@ -830,8 +719,6 @@ ___
 hash_buckets|PROTOTYPE
 
 hash_buckets|DESCBODY
-hash_buckets|PROTOTYPE
-
 
 ```Cpp
  //test_hash_buckets.inp 
@@ -842,19 +729,16 @@ hash_buckets|PROTOTYPE
 */
 
 
-
 ``` 
 
 ___
 ## hash_distribute:
 
 hash_distribute [  [IdList](Types#IdList)  ]  [NodeRanges](Types#NodeRanges)   [_Expr](Types#_Expr) 
-hash_distribute [ ]  [NodeRanges](Types#NodeRanges)   [_Expr](Types#_Expr) 
+
+hash_distribute [ ]  [NodeRanges](Types#NodeRanges)   [_Expr](Types#_Expr)
 
 hash_distribute|DESCBODY
-hash_distribute [  [IdList](Types#IdList)  ]  [NodeRanges](Types#NodeRanges)   [_Expr](Types#_Expr) 
-hash_distribute [ ]  [NodeRanges](Types#NodeRanges)   [_Expr](Types#_Expr) 
-
 
 ```Cpp
  //test_hash_distribute.inp 
@@ -866,7 +750,6 @@ hash_distribute [ ]  [NodeRanges](Types#NodeRanges)   [_Expr](Types#_Expr)
 */
 
 
-
 ``` 
 
 ___
@@ -875,8 +758,6 @@ ___
 ignore [  [IdList](Types#IdList)  ] Expr
 
 ignore|DESCBODY
-ignore [  [IdList](Types#IdList)  ] Expr
-
 
 ```Cpp
  //test_ignore.inp 
@@ -887,7 +768,6 @@ ignore [  [IdList](Types#IdList)  ] Expr
 */
 
 
-
 ``` 
 
 ___
@@ -896,8 +776,6 @@ ___
 in|PROTOTYPE
 
 in|DESCBODY
-in|PROTOTYPE
-
 
 ```Cpp
  //test_in.inp 
@@ -908,17 +786,14 @@ in|PROTOTYPE
 */
 
 
-
 ``` 
 
 ___
 ## index:
 
-index ID [  [IdList](Types#IdList)  ]  [_Expr](Types#_Expr) 
+index ID [  [IdList](Types#IdList)  ]  [_Expr](Types#_Expr)
 
 index|DESCBODY
-index ID [  [IdList](Types#IdList)  ]  [_Expr](Types#_Expr) 
-
 
 ```Cpp
  //test_index.inp 
@@ -929,7 +804,6 @@ index ID [  [IdList](Types#IdList)  ]  [_Expr](Types#_Expr)
 */
 
 
-
 ``` 
 
 ___
@@ -938,8 +812,6 @@ ___
 initialize|PROTOTYPE
 
 initialize|DESCBODY
-initialize|PROTOTYPE
-
 
 ```Cpp
  //test_initialize.inp 
@@ -950,7 +822,6 @@ initialize|PROTOTYPE
 */
 
 
-
 ``` 
 
 ___
@@ -959,8 +830,6 @@ ___
 initialize_all|PROTOTYPE
 
 initialize_all|DESCBODY
-initialize_all|PROTOTYPE
-
 
 ```Cpp
  //test_initialize_all.inp 
@@ -971,7 +840,6 @@ initialize_all|PROTOTYPE
 */
 
 
-
 ``` 
 
 ___
@@ -980,8 +848,6 @@ ___
 intersect|PROTOTYPE
 
 intersect|DESCBODY
-intersect|PROTOTYPE
-
 
 ```Cpp
  //test_intersect.inp 
@@ -992,7 +858,6 @@ intersect|PROTOTYPE
 */
 
 
-
 ``` 
 
 ___
@@ -1001,8 +866,6 @@ ___
 join|PROTOTYPE
 
 join|DESCBODY
-join|PROTOTYPE
-
 
 ```Cpp
  //test_join.inp 
@@ -1013,17 +876,14 @@ join|PROTOTYPE
 */
 
 
-
 ``` 
 
 ___
 ## keep:
 
-keep  [ [IdList](Types#IdList) A](Types# [IdList](Types#IdList) A) 
+keep  [ [IdList](Types#IdList) A](Types# [IdList](Types#IdList) A)
 
 keep|DESCBODY
-keep  [ [IdList](Types#IdList) A](Types# [IdList](Types#IdList) A) 
-
 
 ```Cpp
  //test_keep.inp 
@@ -1034,17 +894,14 @@ keep  [ [IdList](Types#IdList) A](Types# [IdList](Types#IdList) A)
 */
 
 
-
 ``` 
 
 ___
 ## local_compute:
 
-local_compute [  [ [IdList](Types#IdList) Plus](Types# [IdList](Types#IdList) Plus)  ] [  [ [AttrList](Types#AttrList) 3](Types# [AttrList](Types#AttrList) 3)  ]  [_Expr](Types#_Expr) 
+local_compute [  [ [IdList](Types#IdList) Plus](Types# [IdList](Types#IdList) Plus)  ] [  [ [AttrList](Types#AttrList) 3](Types# [AttrList](Types#AttrList) 3)  ]  [_Expr](Types#_Expr)
 
 local_compute|DESCBODY
-local_compute [  [ [IdList](Types#IdList) Plus](Types# [IdList](Types#IdList) Plus)  ] [  [ [AttrList](Types#AttrList) 3](Types# [AttrList](Types#AttrList) 3)  ]  [_Expr](Types#_Expr) 
-
 
 ```Cpp
  //test_local_compute.inp 
@@ -1055,19 +912,16 @@ local_compute [  [ [IdList](Types#IdList) Plus](Types# [IdList](Types#IdList) Pl
 */
 
 
-
 ``` 
 
 ___
 ## local_dedupe:
 
 local_dedupe [  [ [IdList](Types#IdList) Plus](Types# [IdList](Types#IdList) Plus)  ]  [_Expr](Types#_Expr) 
-local_dedupe  [_Expr](Types#_Expr) 
+
+local_dedupe  [_Expr](Types#_Expr)
 
 local_dedupe|DESCBODY
-local_dedupe [  [ [IdList](Types#IdList) Plus](Types# [IdList](Types#IdList) Plus)  ]  [_Expr](Types#_Expr) 
-local_dedupe  [_Expr](Types#_Expr) 
-
 
 ```Cpp
  //test_local_dedupe.inp 
@@ -1079,19 +933,16 @@ local_dedupe  [_Expr](Types#_Expr)
 */
 
 
-
 ``` 
 
 ___
 ## local_group_sequence:
 
 [Hash_buckets](Types#Hash_buckets) local_group_sequence [  [ [AttrList](Types#AttrList) 2](Types# [AttrList](Types#AttrList) 2)  ] ID [  [ [IdList](Types#IdList) Plus](Types# [IdList](Types#IdList) Plus)  ]  [_Expr](Types#_Expr) 
-[Hash_buckets](Types#Hash_buckets) local_group_sequence [  [ [AttrList](Types#AttrList) 2](Types# [AttrList](Types#AttrList) 2)  ] ID [  [ [IdList](Types#IdList) Plus](Types# [IdList](Types#IdList) Plus)  ] [  [ [ [IdList](Types#IdList) S](Types# [IdList](Types#IdList) S) Ex](Types# [ [IdList](Types#IdList) S](Types# [IdList](Types#IdList) S) Ex)  ]  [_Expr](Types#_Expr) 
+
+[Hash_buckets](Types#Hash_buckets) local_group_sequence [  [ [AttrList](Types#AttrList) 2](Types# [AttrList](Types#AttrList) 2)  ] ID [  [ [IdList](Types#IdList) Plus](Types# [IdList](Types#IdList) Plus)  ] [  [ [ [IdList](Types#IdList) S](Types# [IdList](Types#IdList) S) Ex](Types# [ [IdList](Types#IdList) S](Types# [IdList](Types#IdList) S) Ex)  ]  [_Expr](Types#_Expr)
 
 local_group_sequence|DESCBODY
-[Hash_buckets](Types#Hash_buckets) local_group_sequence [  [ [AttrList](Types#AttrList) 2](Types# [AttrList](Types#AttrList) 2)  ] ID [  [ [IdList](Types#IdList) Plus](Types# [IdList](Types#IdList) Plus)  ]  [_Expr](Types#_Expr) 
-[Hash_buckets](Types#Hash_buckets) local_group_sequence [  [ [AttrList](Types#AttrList) 2](Types# [AttrList](Types#AttrList) 2)  ] ID [  [ [IdList](Types#IdList) Plus](Types# [IdList](Types#IdList) Plus)  ] [  [ [ [IdList](Types#IdList) S](Types# [IdList](Types#IdList) S) Ex](Types# [ [IdList](Types#IdList) S](Types# [IdList](Types#IdList) S) Ex)  ]  [_Expr](Types#_Expr) 
-
 
 ```Cpp
  //test_local_group_sequence.inp 
@@ -1103,17 +954,14 @@ Prototype:
 */
 
 
-
 ``` 
 
 ___
 ## local_index:
 
-local_index ID [  [IdList](Types#IdList)  ]  [_Expr](Types#_Expr) 
+local_index ID [  [IdList](Types#IdList)  ]  [_Expr](Types#_Expr)
 
 local_index|DESCBODY
-local_index ID [  [IdList](Types#IdList)  ]  [_Expr](Types#_Expr) 
-
 
 ```Cpp
  //test_local_index.inp 
@@ -1124,7 +972,6 @@ local_index ID [  [IdList](Types#IdList)  ]  [_Expr](Types#_Expr)
 */
 
 
-
 ``` 
 
 ___
@@ -1133,8 +980,6 @@ ___
 local_join|PROTOTYPE
 
 local_join|DESCBODY
-local_join|PROTOTYPE
-
 
 ```Cpp
  //test_local_join.inp 
@@ -1145,7 +990,6 @@ local_join|PROTOTYPE
 */
 
 
-
 ``` 
 
 ___
@@ -1154,8 +998,6 @@ ___
 local_join_no_sort|PROTOTYPE
 
 local_join_no_sort|DESCBODY
-local_join_no_sort|PROTOTYPE
-
 
 ```Cpp
  //test_local_join_no_sort.inp 
@@ -1166,17 +1008,14 @@ local_join_no_sort|PROTOTYPE
 */
 
 
-
 ``` 
 
 ___
 ## local_lookup:
 
-local_lookup ID [  [IdList](Types#IdList)  ]  [_Expr](Types#_Expr) 
+local_lookup ID [  [IdList](Types#IdList)  ]  [_Expr](Types#_Expr)
 
 local_lookup|DESCBODY
-local_lookup ID [  [IdList](Types#IdList)  ]  [_Expr](Types#_Expr) 
-
 
 ```Cpp
  //test_local_lookup.inp 
@@ -1187,25 +1026,22 @@ local_lookup ID [  [IdList](Types#IdList)  ]  [_Expr](Types#_Expr)
 */
 
 
-
 ``` 
 
 ___
 ## local_print:
 
 local_print STRING_CONST Query
+
 local_print Query
+
 local_print COUNT Query
+
 local_print [  [SNC](Types#SNC)  , NUMBER_CONST ] Query
+
 local_print [  [SNC](Types#SNC)  , NUMBER_CONST ] STRING_CONST Query
 
 local_print|DESCBODY
-local_print STRING_CONST Query
-local_print Query
-local_print COUNT Query
-local_print [  [SNC](Types#SNC)  , NUMBER_CONST ] Query
-local_print [  [SNC](Types#SNC)  , NUMBER_CONST ] STRING_CONST Query
-
 
 ```Cpp
  //test_local_print.inp 
@@ -1220,17 +1056,14 @@ local_print [  [SNC](Types#SNC)  , NUMBER_CONST ] STRING_CONST Query
 */
 
 
-
 ``` 
 
 ___
 ## local_sort:
 
-local_sort [  [ [IdList](Types#IdList) S](Types# [IdList](Types#IdList) S)  ]  [_Expr](Types#_Expr) 
+local_sort [  [ [IdList](Types#IdList) S](Types# [IdList](Types#IdList) S)  ]  [_Expr](Types#_Expr)
 
 local_sort|DESCBODY
-local_sort [  [ [IdList](Types#IdList) S](Types# [IdList](Types#IdList) S)  ]  [_Expr](Types#_Expr) 
-
 
 ```Cpp
  //test_local_sort.inp 
@@ -1241,17 +1074,14 @@ local_sort [  [ [IdList](Types#IdList) S](Types# [IdList](Types#IdList) S)  ]  [
 */
 
 
-
 ``` 
 
 ___
 ## lookup:
 
-lookup ID [  [IdList](Types#IdList)  ]  [_Expr](Types#_Expr) 
+lookup ID [  [IdList](Types#IdList)  ]  [_Expr](Types#_Expr)
 
 lookup|DESCBODY
-lookup ID [  [IdList](Types#IdList)  ]  [_Expr](Types#_Expr) 
-
 
 ```Cpp
  //test_lookup.inp 
@@ -1262,7 +1092,6 @@ lookup ID [  [IdList](Types#IdList)  ]  [_Expr](Types#_Expr)
 */
 
 
-
 ``` 
 
 ___
@@ -1271,8 +1100,6 @@ ___
 macro|PROTOTYPE
 
 macro|DESCBODY
-macro|PROTOTYPE
-
 
 ```Cpp
  //test_macro.inp 
@@ -1283,7 +1110,6 @@ macro|PROTOTYPE
 */
 
 
-
 ``` 
 
 ___
@@ -1292,8 +1118,6 @@ ___
 macro2|PROTOTYPE
 
 macro2|DESCBODY
-macro2|PROTOTYPE
-
 
 ```Cpp
  //test_macro2.inp 
@@ -1304,7 +1128,6 @@ macro2|PROTOTYPE
 */
 
 
-
 ``` 
 
 ___
@@ -1313,8 +1136,6 @@ ___
 macro_m4|PROTOTYPE
 
 macro_m4|DESCBODY
-macro_m4|PROTOTYPE
-
 
 ```Cpp
  //test_macro_m4.inp 
@@ -1325,7 +1146,6 @@ macro_m4|PROTOTYPE
 */
 
 
-
 ``` 
 
 ___
@@ -1334,8 +1154,6 @@ ___
 max_combinations|PROTOTYPE
 
 max_combinations|DESCBODY
-max_combinations|PROTOTYPE
-
 
 ```Cpp
  //test_max_combinations.inp 
@@ -1346,19 +1164,16 @@ max_combinations|PROTOTYPE
 */
 
 
-
 ``` 
 
 ___
 ## minimum_closure:
 
 minimum_closure  [_Expr](Types#_Expr) 
-minimum_closure [ NUMBER_CONST ]  [_Expr](Types#_Expr) 
+
+minimum_closure [ NUMBER_CONST ]  [_Expr](Types#_Expr)
 
 minimum_closure|DESCBODY
-minimum_closure  [_Expr](Types#_Expr) 
-minimum_closure [ NUMBER_CONST ]  [_Expr](Types#_Expr) 
-
 
 ```Cpp
  //test_minimum_closure.inp 
@@ -1370,7 +1185,6 @@ minimum_closure [ NUMBER_CONST ]  [_Expr](Types#_Expr)
 */
 
 
-
 ``` 
 
 ___
@@ -1379,8 +1193,6 @@ ___
 minus|PROTOTYPE
 
 minus|DESCBODY
-minus|PROTOTYPE
-
 
 ```Cpp
  //test_minus.inp 
@@ -1391,7 +1203,6 @@ minus|PROTOTYPE
 */
 
 
-
 ``` 
 
 ___
@@ -1400,8 +1211,6 @@ ___
 [Hash_buckets](Types#Hash_buckets) multi_group_sequence [  [FieldList](Types#FieldList)  ] ID [  [IdList](Types#IdList)  ] [ ExprList2 ]
 
 multi_group_sequence|DESCBODY
-[Hash_buckets](Types#Hash_buckets) multi_group_sequence [  [FieldList](Types#FieldList)  ] ID [  [IdList](Types#IdList)  ] [ ExprList2 ]
-
 
 ```Cpp
  //test_multi_group_sequence.inp 
@@ -1412,7 +1221,6 @@ Prototype:
 */
 
 
-
 ``` 
 
 ___
@@ -1421,8 +1229,6 @@ ___
 new_tag  [JSon](Types#JSon)  Expr
 
 new_tag|DESCBODY
-new_tag  [JSon](Types#JSon)  Expr
-
 
 ```Cpp
  //test_new_tag.inp 
@@ -1433,7 +1239,6 @@ new_tag  [JSon](Types#JSon)  Expr
 */
 
 
-
 ``` 
 
 ___
@@ -1442,8 +1247,6 @@ ___
 _option (  [StringConsts](Types#StringConsts)  )
 
 _option|DESCBODY
-_option (  [StringConsts](Types#StringConsts)  )
-
 
 ```Cpp
  //test__option.inp 
@@ -1454,19 +1257,16 @@ _option (  [StringConsts](Types#StringConsts)  )
 */
 
 
-
 ``` 
 
 ___
 ## parallel:
 
 parallel PROJECT [  [ [AttrList](Types#AttrList) 2](Types# [AttrList](Types#AttrList) 2)  ] Expr
+
 parallel ID ID PROJECT [  [ [AttrList](Types#AttrList) 2](Types# [AttrList](Types#AttrList) 2)  ] Expr
 
 parallel|DESCBODY
-parallel PROJECT [  [ [AttrList](Types#AttrList) 2](Types# [AttrList](Types#AttrList) 2)  ] Expr
-parallel ID ID PROJECT [  [ [AttrList](Types#AttrList) 2](Types# [AttrList](Types#AttrList) 2)  ] Expr
-
 
 ```Cpp
  //test_parallel.inp 
@@ -1478,19 +1278,16 @@ parallel ID ID PROJECT [  [ [AttrList](Types#AttrList) 2](Types# [AttrList](Type
 */
 
 
-
 ``` 
 
 ___
 ## parallel_group_sequence:
 
 [Hash_buckets](Types#Hash_buckets) parallel_group_sequence [  [ [AttrList](Types#AttrList) 2](Types# [AttrList](Types#AttrList) 2)  ] ID [  [ [IdList](Types#IdList) Plus](Types# [IdList](Types#IdList) Plus)  ]  [_Expr](Types#_Expr) 
-[Hash_buckets](Types#Hash_buckets) parallel_group_sequence [  [ [AttrList](Types#AttrList) 2](Types# [AttrList](Types#AttrList) 2)  ] ID [  [ [IdList](Types#IdList) Plus](Types# [IdList](Types#IdList) Plus)  ] [  [ [ [IdList](Types#IdList) S](Types# [IdList](Types#IdList) S) Ex](Types# [ [IdList](Types#IdList) S](Types# [IdList](Types#IdList) S) Ex)  ]  [_Expr](Types#_Expr) 
+
+[Hash_buckets](Types#Hash_buckets) parallel_group_sequence [  [ [AttrList](Types#AttrList) 2](Types# [AttrList](Types#AttrList) 2)  ] ID [  [ [IdList](Types#IdList) Plus](Types# [IdList](Types#IdList) Plus)  ] [  [ [ [IdList](Types#IdList) S](Types# [IdList](Types#IdList) S) Ex](Types# [ [IdList](Types#IdList) S](Types# [IdList](Types#IdList) S) Ex)  ]  [_Expr](Types#_Expr)
 
 parallel_group_sequence|DESCBODY
-[Hash_buckets](Types#Hash_buckets) parallel_group_sequence [  [ [AttrList](Types#AttrList) 2](Types# [AttrList](Types#AttrList) 2)  ] ID [  [ [IdList](Types#IdList) Plus](Types# [IdList](Types#IdList) Plus)  ]  [_Expr](Types#_Expr) 
-[Hash_buckets](Types#Hash_buckets) parallel_group_sequence [  [ [AttrList](Types#AttrList) 2](Types# [AttrList](Types#AttrList) 2)  ] ID [  [ [IdList](Types#IdList) Plus](Types# [IdList](Types#IdList) Plus)  ] [  [ [ [IdList](Types#IdList) S](Types# [IdList](Types#IdList) S) Ex](Types# [ [IdList](Types#IdList) S](Types# [IdList](Types#IdList) S) Ex)  ]  [_Expr](Types#_Expr) 
-
 
 ```Cpp
  //test_parallel_group_sequence.inp 
@@ -1502,7 +1299,6 @@ Prototype:
 */
 
 
-
 ``` 
 
 ___
@@ -1511,8 +1307,6 @@ ___
 param_add ID STRING_CONST
 
 param_add|DESCBODY
-param_add ID STRING_CONST
-
 
 ```Cpp
  //test_param_add.inp 
@@ -1523,29 +1317,26 @@ param_add ID STRING_CONST
 */
 
 
-
 ``` 
 
 ___
 ## print:
 
 print Query
+
 print COUNT Query
+
 print STRING_CONST Query
+
 print STRING_CONST
+
 print [  [SNC](Types#SNC)  , NUMBER_CONST ] Query
+
 print [  [SNC](Types#SNC)  , NUMBER_CONST ] STRING_CONST Query
+
 print TIME
 
 print|DESCBODY
-print Query
-print COUNT Query
-print STRING_CONST Query
-print STRING_CONST
-print [  [SNC](Types#SNC)  , NUMBER_CONST ] Query
-print [  [SNC](Types#SNC)  , NUMBER_CONST ] STRING_CONST Query
-print TIME
-
 
 ```Cpp
  //test_print.inp 
@@ -1561,23 +1352,6 @@ print [  [SNC](Types#SNC)  , NUMBER_CONST ] STRING_CONST Query
 print TIME
 */
 
-file f1	    [](x0 int1 , x1 int1) _generate 20 // generate data
-
-print [0,5] select [(x0 > x1)] f1 //print Query
-
-print count f1//print COUNT Query
-
-print "test.csv" f1 //print STRING_CONST Query writes to file.
-
-print [-10, 10] sort [x0, -x1] f1 //print [ SNC , NUMBER_CONST ] Query
-
-print "yo" //print STRING_CONST
-
-//DONT_KNOW //print [ SNC , NUMBER_CONST ] STRING_CONST Query 
-
-print time //print TIME
-;
-
 
 ``` 
 
@@ -1587,8 +1361,6 @@ ___
 print_nl STRING_CONST
 
 print_nl|DESCBODY
-print_nl STRING_CONST
-
 
 ```Cpp
  //test_print_nl.inp 
@@ -1599,17 +1371,14 @@ print_nl STRING_CONST
 */
 
 
-
 ``` 
 
 ___
 ## print_stats:
 
-print_stats  [ID_T](Types#ID_T) 
+print_stats  [ID_T](Types#ID_T)
 
 print_stats|DESCBODY
-print_stats  [ID_T](Types#ID_T) 
-
 
 ```Cpp
  //test_print_stats.inp 
@@ -1620,7 +1389,6 @@ print_stats  [ID_T](Types#ID_T)
 */
 
 
-
 ``` 
 
 ___
@@ -1629,8 +1397,6 @@ ___
 project [  [AttrList](Types#AttrList)  ] Expr
 
 project|DESCBODY
-project [  [AttrList](Types#AttrList)  ] Expr
-
 
 ```Cpp
  //test_project.inp 
@@ -1641,7 +1407,6 @@ project [  [AttrList](Types#AttrList)  ] Expr
 */
 
 
-
 ``` 
 
 ___
@@ -1650,8 +1415,6 @@ ___
 project2 [  [ [AttrList](Types#AttrList) 2](Types# [AttrList](Types#AttrList) 2)  ] Expr
 
 project2|DESCBODY
-project2 [  [ [AttrList](Types#AttrList) 2](Types# [AttrList](Types#AttrList) 2)  ] Expr
-
 
 ```Cpp
  //test_project2.inp 
@@ -1662,19 +1425,16 @@ project2 [  [ [AttrList](Types#AttrList) 2](Types# [AttrList](Types#AttrList) 2)
 */
 
 
-
 ``` 
 
 ___
 ## record_number:
 
 record_number [ NUMBER_CONST ] Expr
+
 record_number [ NUMBER_CONST , NUMBER_CONST ] Expr
 
 record_number|DESCBODY
-record_number [ NUMBER_CONST ] Expr
-record_number [ NUMBER_CONST , NUMBER_CONST ] Expr
-
 
 ```Cpp
  //test_record_number.inp 
@@ -1686,7 +1446,6 @@ record_number [ NUMBER_CONST , NUMBER_CONST ] Expr
 */
 
 
-
 ``` 
 
 ___
@@ -1695,8 +1454,6 @@ ___
 rename [  [RenameList](Types#RenameList)  ] Expr
 
 rename|DESCBODY
-rename [  [RenameList](Types#RenameList)  ] Expr
-
 
 ```Cpp
  //test_rename.inp 
@@ -1707,7 +1464,6 @@ rename [  [RenameList](Types#RenameList)  ] Expr
 */
 
 
-
 ``` 
 
 ___
@@ -1716,8 +1472,6 @@ ___
 required|PROTOTYPE
 
 required|DESCBODY
-required|PROTOTYPE
-
 
 ```Cpp
  //test_required.inp 
@@ -1728,19 +1482,16 @@ required|PROTOTYPE
 */
 
 
-
 ``` 
 
 ___
 ## result:
 
 result  [ALIAS_ID](Types#ALIAS_ID)  STRING_CONST STRING_CONST Query
+
 result  [ALIAS_ID](Types#ALIAS_ID)  Query
 
 result|DESCBODY
-result  [ALIAS_ID](Types#ALIAS_ID)  STRING_CONST STRING_CONST Query
-result  [ALIAS_ID](Types#ALIAS_ID)  Query
-
 
 ```Cpp
  //test_result.inp 
@@ -1752,17 +1503,14 @@ result  [ALIAS_ID](Types#ALIAS_ID)  Query
 */
 
 
-
 ``` 
 
 ___
 ## safe:
 
-safe  [ [IdList](Types#IdList) A](Types# [IdList](Types#IdList) A) 
+safe  [ [IdList](Types#IdList) A](Types# [IdList](Types#IdList) A)
 
 safe|DESCBODY
-safe  [ [IdList](Types#IdList) A](Types# [IdList](Types#IdList) A) 
-
 
 ```Cpp
  //test_safe.inp 
@@ -1773,7 +1521,6 @@ safe  [ [IdList](Types#IdList) A](Types# [IdList](Types#IdList) A)
 */
 
 
-
 ``` 
 
 ___
@@ -1782,8 +1529,6 @@ ___
 sdiff|PROTOTYPE
 
 sdiff|DESCBODY
-sdiff|PROTOTYPE
-
 
 ```Cpp
  //test_sdiff.inp 
@@ -1794,7 +1539,6 @@ sdiff|PROTOTYPE
 */
 
 
-
 ``` 
 
 ___
@@ -1803,8 +1547,6 @@ ___
 select [  [Condition](Types#Condition)  ] Expr
 
 select|DESCBODY
-select [  [Condition](Types#Condition)  ] Expr
-
 
 ```Cpp
  //test_select.inp 
@@ -1815,7 +1557,6 @@ select [  [Condition](Types#Condition)  ] Expr
 */
 
 
-
 ``` 
 
 ___
@@ -1824,8 +1565,6 @@ ___
 sequence [  [ [AttrList](Types#AttrList) 2](Types# [AttrList](Types#AttrList) 2)  ] ID Expr
 
 sequence|DESCBODY
-sequence [  [ [AttrList](Types#AttrList) 2](Types# [AttrList](Types#AttrList) 2)  ] ID Expr
-
 
 ```Cpp
  //test_sequence.inp 
@@ -1836,7 +1575,6 @@ sequence [  [ [AttrList](Types#AttrList) 2](Types# [AttrList](Types#AttrList) 2)
 */
 
 
-
 ``` 
 
 ___
@@ -1845,8 +1583,6 @@ ___
 single|PROTOTYPE
 
 single|DESCBODY
-single|PROTOTYPE
-
 
 ```Cpp
  //test_single.inp 
@@ -1857,21 +1593,18 @@ single|PROTOTYPE
 */
 
 
-
 ``` 
 
 ___
 ## single_result:
 
 single_result  [ALIAS_ID](Types#ALIAS_ID)  STRING_CONST Query
+
 single_result  [ALIAS_ID](Types#ALIAS_ID)  STRING_CONST STRING_CONST Query
+
 single_result  [ALIAS_ID](Types#ALIAS_ID)  Query
 
 single_result|DESCBODY
-single_result  [ALIAS_ID](Types#ALIAS_ID)  STRING_CONST Query
-single_result  [ALIAS_ID](Types#ALIAS_ID)  STRING_CONST STRING_CONST Query
-single_result  [ALIAS_ID](Types#ALIAS_ID)  Query
-
 
 ```Cpp
  //test_single_result.inp 
@@ -1884,21 +1617,18 @@ single_result  [ALIAS_ID](Types#ALIAS_ID)  Query
 */
 
 
-
 ``` 
 
 ___
 ## single_result_to_all:
 
 single_result_to_all  [ALIAS_ID](Types#ALIAS_ID)  STRING_CONST Query
+
 single_result_to_all  [ALIAS_ID](Types#ALIAS_ID)  STRING_CONST STRING_CONST Query
+
 single_result_to_all  [ALIAS_ID](Types#ALIAS_ID)  Query
 
 single_result_to_all|DESCBODY
-single_result_to_all  [ALIAS_ID](Types#ALIAS_ID)  STRING_CONST Query
-single_result_to_all  [ALIAS_ID](Types#ALIAS_ID)  STRING_CONST STRING_CONST Query
-single_result_to_all  [ALIAS_ID](Types#ALIAS_ID)  Query
-
 
 ```Cpp
  //test_single_result_to_all.inp 
@@ -1911,17 +1641,14 @@ single_result_to_all  [ALIAS_ID](Types#ALIAS_ID)  Query
 */
 
 
-
 ``` 
 
 ___
 ## sort:
 
-sort [  [ [IdList](Types#IdList) S](Types# [IdList](Types#IdList) S)  ]  [_Expr](Types#_Expr) 
+sort [  [ [IdList](Types#IdList) S](Types# [IdList](Types#IdList) S)  ]  [_Expr](Types#_Expr)
 
 sort|DESCBODY
-sort [  [ [IdList](Types#IdList) S](Types# [IdList](Types#IdList) S)  ]  [_Expr](Types#_Expr) 
-
 
 ```Cpp
  //test_sort.inp 
@@ -1932,19 +1659,16 @@ sort [  [ [IdList](Types#IdList) S](Types# [IdList](Types#IdList) S)  ]  [_Expr]
 */
 
 
-
 ``` 
 
 ___
 ## split:
 
 split  [ALIAS_ID](Types#ALIAS_ID)   [Opt [StringConsts](Types#StringConsts) ](Types#Opt [StringConsts](Types#StringConsts) )  [  [Condition](Types#Condition)  ]  [ALIAS_ID](Types#ALIAS_ID)   [Opt [StringConsts](Types#StringConsts) ](Types#Opt [StringConsts](Types#StringConsts) )  Query
+
 split  [ALIAS_ID](Types#ALIAS_ID)   [Opt [StringConsts](Types#StringConsts) ](Types#Opt [StringConsts](Types#StringConsts) )  Query
 
 split|DESCBODY
-split  [ALIAS_ID](Types#ALIAS_ID)   [Opt [StringConsts](Types#StringConsts) ](Types#Opt [StringConsts](Types#StringConsts) )  [  [Condition](Types#Condition)  ]  [ALIAS_ID](Types#ALIAS_ID)   [Opt [StringConsts](Types#StringConsts) ](Types#Opt [StringConsts](Types#StringConsts) )  Query
-split  [ALIAS_ID](Types#ALIAS_ID)   [Opt [StringConsts](Types#StringConsts) ](Types#Opt [StringConsts](Types#StringConsts) )  Query
-
 
 ```Cpp
  //test_split.inp 
@@ -1956,7 +1680,6 @@ split  [ALIAS_ID](Types#ALIAS_ID)   [Opt [StringConsts](Types#StringConsts) ](Ty
 */
 
 
-
 ``` 
 
 ___
@@ -1965,8 +1688,6 @@ ___
 template|PROTOTYPE
 
 template|DESCBODY
-template|PROTOTYPE
-
 
 ```Cpp
  //test_template.inp 
@@ -1977,7 +1698,6 @@ template|PROTOTYPE
 */
 
 
-
 ``` 
 
 ___
@@ -1986,8 +1706,6 @@ ___
 time|PROTOTYPE
 
 time|DESCBODY
-time|PROTOTYPE
-
 
 ```Cpp
  //test_time.inp 
@@ -1998,7 +1716,6 @@ time|PROTOTYPE
 */
 
 
-
 ``` 
 
 ___
@@ -2007,8 +1724,6 @@ ___
 _trace [  [Condition](Types#Condition)  ]
 
 _trace|DESCBODY
-_trace [  [Condition](Types#Condition)  ]
-
 
 ```Cpp
  //test__trace.inp 
@@ -2019,7 +1734,6 @@ _trace [  [Condition](Types#Condition)  ]
 */
 
 
-
 ``` 
 
 ___
@@ -2028,8 +1742,6 @@ ___
 tselect|PROTOTYPE
 
 tselect|DESCBODY
-tselect|PROTOTYPE
-
 
 ```Cpp
  //test_tselect.inp 
@@ -2040,17 +1752,14 @@ tselect|PROTOTYPE
 */
 
 
-
 ``` 
 
 ___
 ## type_check:
 
-type_check [  [TypeDef](Types#TypeDef)  , ID ]  [ID_T](Types#ID_T) 
+type_check [  [TypeDef](Types#TypeDef)  , ID ]  [ID_T](Types#ID_T)
 
 type_check|DESCBODY
-type_check [  [TypeDef](Types#TypeDef)  , ID ]  [ID_T](Types#ID_T) 
-
 
 ```Cpp
  //test_type_check.inp 
@@ -2061,7 +1770,6 @@ type_check [  [TypeDef](Types#TypeDef)  , ID ]  [ID_T](Types#ID_T)
 */
 
 
-
 ``` 
 
 ___
@@ -2070,8 +1778,6 @@ ___
 union|PROTOTYPE
 
 union|DESCBODY
-union|PROTOTYPE
-
 
 ```Cpp
  //test_union.inp 
@@ -2082,7 +1788,6 @@ union|PROTOTYPE
 */
 
 
-
 ``` 
 
 ___
@@ -2091,8 +1796,6 @@ ___
 union2|PROTOTYPE
 
 union2|DESCBODY
-union2|PROTOTYPE
-
 
 ```Cpp
  //test_union2.inp 
@@ -2103,7 +1806,6 @@ union2|PROTOTYPE
 */
 
 
-
 ``` 
 
 ___
@@ -2112,8 +1814,6 @@ ___
 union_add ID Query
 
 union_add|DESCBODY
-union_add ID Query
-
 
 ```Cpp
  //test_union_add.inp 
@@ -2124,7 +1824,6 @@ union_add ID Query
 */
 
 
-
 ``` 
 
 ___
@@ -2133,8 +1832,6 @@ ___
 union_add2 ID Query
 
 union_add2|DESCBODY
-union_add2 ID Query
-
 
 ```Cpp
  //test_union_add2.inp 
@@ -2145,7 +1842,6 @@ union_add2 ID Query
 */
 
 
-
 ``` 
 
 ___
@@ -2154,8 +1850,6 @@ ___
 union_end ID
 
 union_end|DESCBODY
-union_end ID
-
 
 ```Cpp
  //test_union_end.inp 
@@ -2166,17 +1860,14 @@ union_end ID
 */
 
 
-
 ``` 
 
 ___
 ## use:
 
-use  [StringConsts](Types#StringConsts) 
+use  [StringConsts](Types#StringConsts)
 
 use|DESCBODY
-use  [StringConsts](Types#StringConsts) 
-
 
 ```Cpp
  //test_use.inp 
@@ -2187,21 +1878,18 @@ use  [StringConsts](Types#StringConsts)
 */
 
 
-
 ``` 
 
 ___
 ## validate:
 
 validate Query = Query
+
 validate NUMBER_CONST = COUNT Query
+
 validate COUNT Query = COUNT Query
 
 validate|DESCBODY
-validate Query = Query
-validate NUMBER_CONST = COUNT Query
-validate COUNT Query = COUNT Query
-
 
 ```Cpp
  //test_validate.inp 
@@ -2214,7 +1902,6 @@ validate COUNT Query = COUNT Query
 */
 
 
-
 ``` 
 
 ___
@@ -2223,8 +1910,6 @@ ___
 virtual_project [  [ [AttrList](Types#AttrList) X](Types# [AttrList](Types#AttrList) X)  ] Expr
 
 virtual_project|DESCBODY
-virtual_project [  [ [AttrList](Types#AttrList) X](Types# [AttrList](Types#AttrList) X)  ] Expr
-
 
 ```Cpp
  //test_virtual_project.inp 
@@ -2235,7 +1920,6 @@ virtual_project [  [ [AttrList](Types#AttrList) X](Types# [AttrList](Types#AttrL
 */
 
 
-
 ``` 
 
 ___
@@ -2244,8 +1928,6 @@ ___
 while ID program END
 
 while|DESCBODY
-while ID program END
-
 
 ```Cpp
  //test_while.inp 
@@ -2256,7 +1938,6 @@ while ID program END
 */
 
 
-
 ``` 
 
 ___
@@ -2265,8 +1946,6 @@ ___
 while_change ID program END
 
 while_change|DESCBODY
-while_change ID program END
-
 
 ```Cpp
  //test_while_change.inp 
@@ -2277,7 +1956,6 @@ while_change ID program END
 */
 
 
-
 ``` 
 
 ___
@@ -2286,8 +1964,6 @@ ___
 words [ NUMBER_CONST ,  [IdList](Types#IdList)  ] [  [IdList](Types#IdList)  ] Expr
 
 words|DESCBODY
-words [ NUMBER_CONST ,  [IdList](Types#IdList)  ] [  [IdList](Types#IdList)  ] Expr
-
 
 ```Cpp
  //test_words.inp 
@@ -2296,7 +1972,6 @@ test_words.inp
 Prototype:
 words [ NUMBER_CONST ,  [IdList](Types#IdList)  ] [  [IdList](Types#IdList)  ] Expr
 */
-
 
 
 ``` 
