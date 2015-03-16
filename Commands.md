@@ -1561,6 +1561,22 @@ print [  [SNC](Types#SNC)  , NUMBER_CONST ] STRING_CONST Query
 print TIME
 */
 
+file f1	    [](x0 int1 , x1 int1) _generate 20 // generate data
+
+print [0,5] select [(x0 > x1)] f1 //print Query
+
+print count f1//print COUNT Query
+
+print "test.csv" f1 //print STRING_CONST Query writes to file.
+
+print [-10, 10] sort [x0, -x1] f1 //print [ SNC , NUMBER_CONST ] Query
+
+print "yo" //print STRING_CONST
+
+//DONT_KNOW //print [ SNC , NUMBER_CONST ] STRING_CONST Query 
+
+print time //print TIME
+;
 
 
 ``` 
