@@ -12,6 +12,7 @@ add_tag  [JSon](Types#JSon)  Expr
 
 add_tag|DESCBODY
 
+
 ```Cpp
  //test_add_tag.inp 
 /*
@@ -19,6 +20,7 @@ test_add_tag.inp
 Prototype:
 add_tag  [JSon](Types#JSon)  Expr
 */
+
 
 
 ``` 
@@ -116,7 +118,7 @@ as_file|PROTOTYPE
 ___
 ## balance:
 
-balance  [_Expr](Types#_Expr) 
+balance  [_Expr](Types#_Expr)
 
 balance|DESCBODY
 
@@ -153,8 +155,10 @@ ___
 ## blob:
 
 blob ID STRING_CONST  [BlobBody](Types#BlobBody) 
+
 blob ID STRING_CONST STRING_CONST  [BlobBody](Types#BlobBody) 
-blob ID  [BlobBody](Types#BlobBody) 
+
+blob ID  [BlobBody](Types#BlobBody)
 
 blob|DESCBODY
 
@@ -175,7 +179,8 @@ ___
 ## closure:
 
 closure  [_Expr](Types#_Expr) 
-closure [ NUMBER_CONST ]  [_Expr](Types#_Expr) 
+
+closure [ NUMBER_CONST ]  [_Expr](Types#_Expr)
 
 closure|DESCBODY
 
@@ -195,7 +200,8 @@ ___
 ## cluster_sort:
 
 [Hash_buckets](Types#Hash_buckets) cluster_sort [  [IdList](Types#IdList)  ] [  [IdList](Types#IdList)  ]  [_Expr](Types#_Expr) 
-[Hash_buckets](Types#Hash_buckets) cluster_sort [  [IdList](Types#IdList)  ] ID  [_Expr](Types#_Expr) 
+
+[Hash_buckets](Types#Hash_buckets) cluster_sort [  [IdList](Types#IdList)  ] ID  [_Expr](Types#_Expr)
 
 cluster_sort|DESCBODY
 
@@ -214,7 +220,7 @@ Prototype:
 ___
 ## compute:
 
-[Hash_buckets](Types#Hash_buckets) compute [  [ [IdList](Types#IdList) Plus](Types# [IdList](Types#IdList) Plus)  ] [  [ [AttrList](Types#AttrList) 3](Types# [AttrList](Types#AttrList) 3)  ]  [_Expr](Types#_Expr) 
+[Hash_buckets](Types#Hash_buckets) compute [  [ [IdList](Types#IdList) Plus](Types# [IdList](Types#IdList) Plus)  ] [  [ [AttrList](Types#AttrList) 3](Types# [AttrList](Types#AttrList) 3)  ]  [_Expr](Types#_Expr)
 
 compute|DESCBODY
 
@@ -269,7 +275,8 @@ ___
 ## dedupe:
 
 [Hash_buckets](Types#Hash_buckets) dedupe  [_Expr](Types#_Expr) 
-[Hash_buckets](Types#Hash_buckets) dedupe [  [ [IdList](Types#IdList) Plus](Types# [IdList](Types#IdList) Plus)  ]  [_Expr](Types#_Expr) 
+
+[Hash_buckets](Types#Hash_buckets) dedupe [  [ [IdList](Types#IdList) Plus](Types# [IdList](Types#IdList) Plus)  ]  [_Expr](Types#_Expr)
 
 dedupe|DESCBODY
 
@@ -288,7 +295,7 @@ Prototype:
 ___
 ## dedupe2:
 
-[Hash_buckets](Types#Hash_buckets) dedupe2 [  [ [IdList](Types#IdList) Plus](Types# [IdList](Types#IdList) Plus)  ]  [_Expr](Types#_Expr) 
+[Hash_buckets](Types#Hash_buckets) dedupe2 [  [ [IdList](Types#IdList) Plus](Types# [IdList](Types#IdList) Plus)  ]  [_Expr](Types#_Expr)
 
 dedupe2|DESCBODY
 
@@ -306,7 +313,7 @@ Prototype:
 ___
 ## dedupe_max:
 
-[Hash_buckets](Types#Hash_buckets) dedupe_max [  [ [IdList](Types#IdList) Plus](Types# [IdList](Types#IdList) Plus)  ] [  [IdList](Types#IdList)  ]  [_Expr](Types#_Expr) 
+[Hash_buckets](Types#Hash_buckets) dedupe_max [  [ [IdList](Types#IdList) Plus](Types# [IdList](Types#IdList) Plus)  ] [  [IdList](Types#IdList)  ]  [_Expr](Types#_Expr)
 
 dedupe_max|DESCBODY
 
@@ -324,7 +331,7 @@ Prototype:
 ___
 ## dedupe_min:
 
-[Hash_buckets](Types#Hash_buckets) dedupe_min [  [ [IdList](Types#IdList) Plus](Types# [IdList](Types#IdList) Plus)  ] [  [IdList](Types#IdList)  ]  [_Expr](Types#_Expr) 
+[Hash_buckets](Types#Hash_buckets) dedupe_min [  [ [IdList](Types#IdList) Plus](Types# [IdList](Types#IdList) Plus)  ] [  [IdList](Types#IdList)  ]  [_Expr](Types#_Expr)
 
 dedupe_min|DESCBODY
 
@@ -379,9 +386,13 @@ ___
 ## embed:
 
 embed _FILE ID [  [Opt [IdList](Types#IdList) ](Types#Opt [IdList](Types#IdList) )  ] (  [FieldList](Types#FieldList)  )
+
 embed _FILE  [ALIAS_ID](Types#ALIAS_ID)  AS_FILE  [ID_T](Types#ID_T) 
+
 embed _FILE  [ALIAS_ID](Types#ALIAS_ID)  AS_FILE  [ID_T](Types#ID_T)  (  [ [AttrList](Types#AttrList) 4](Types# [AttrList](Types#AttrList) 4)  )
+
 embed _FILE  [ALIAS_ID](Types#ALIAS_ID)  (  [ [ [AttrList](Types#AttrList) 4](Types# [AttrList](Types#AttrList) 4) List](Types# [ [AttrList](Types#AttrList) 4](Types# [AttrList](Types#AttrList) 4) List)  )
+
 embed STRING_CONST
 
 embed|DESCBODY
@@ -459,7 +470,8 @@ ___
 ## erase:
 
 erase  [StringConsts](Types#StringConsts) 
-erase  [IdList](Types#IdList) 
+
+erase  [IdList](Types#IdList)
 
 erase|DESCBODY
 
@@ -551,7 +563,8 @@ ___
 ## _file:
 
 _file ID STRING_CONST [  [Opt [IdList](Types#IdList) ](Types#Opt [IdList](Types#IdList) )  ] (  [FieldList](Types#FieldList)  )  [InitalizeFile](Types#InitalizeFile) 
-_file ID [  [Opt [IdList](Types#IdList) ](Types#Opt [IdList](Types#IdList) )  ] (  [FieldList](Types#FieldList)  )  [InitalizeFile](Types#InitalizeFile) 
+
+_file ID [  [Opt [IdList](Types#IdList) ](Types#Opt [IdList](Types#IdList) )  ] (  [FieldList](Types#FieldList)  )  [InitalizeFile](Types#InitalizeFile)
 
 _file|DESCBODY
 
@@ -571,6 +584,7 @@ ___
 ## file_attribute:
 
 file_attribute ID [ NUMBER_CONST ]
+
 file_attribute [  [Condition](Types#Condition)  ]
 
 file_attribute|DESCBODY
@@ -591,7 +605,8 @@ ___
 ## frequecy:
 
 [Hash_buckets](Types#Hash_buckets) frequecy  [_Expr](Types#_Expr) 
-[Hash_buckets](Types#Hash_buckets) frequecy [  [ [IdList](Types#IdList) Plus](Types# [IdList](Types#IdList) Plus)  ]  [_Expr](Types#_Expr) 
+
+[Hash_buckets](Types#Hash_buckets) frequecy [  [ [IdList](Types#IdList) Plus](Types# [IdList](Types#IdList) Plus)  ]  [_Expr](Types#_Expr)
 
 frequecy|DESCBODY
 
@@ -665,7 +680,8 @@ ___
 ## group_sequence:
 
 [Hash_buckets](Types#Hash_buckets) group_sequence [  [ [AttrList](Types#AttrList) 2](Types# [AttrList](Types#AttrList) 2)  ] ID [  [ [IdList](Types#IdList) Plus](Types# [IdList](Types#IdList) Plus)  ]  [_Expr](Types#_Expr) 
-[Hash_buckets](Types#Hash_buckets) group_sequence [  [ [AttrList](Types#AttrList) 2](Types# [AttrList](Types#AttrList) 2)  ] ID [  [ [IdList](Types#IdList) Plus](Types# [IdList](Types#IdList) Plus)  ] [  [ [ [IdList](Types#IdList) S](Types# [IdList](Types#IdList) S) Ex](Types# [ [IdList](Types#IdList) S](Types# [IdList](Types#IdList) S) Ex)  ]  [_Expr](Types#_Expr) 
+
+[Hash_buckets](Types#Hash_buckets) group_sequence [  [ [AttrList](Types#AttrList) 2](Types# [AttrList](Types#AttrList) 2)  ] ID [  [ [IdList](Types#IdList) Plus](Types# [IdList](Types#IdList) Plus)  ] [  [ [ [IdList](Types#IdList) S](Types# [IdList](Types#IdList) S) Ex](Types# [ [IdList](Types#IdList) S](Types# [IdList](Types#IdList) S) Ex)  ]  [_Expr](Types#_Expr)
 
 group_sequence|DESCBODY
 
@@ -721,7 +737,8 @@ ___
 ## hash_distribute:
 
 hash_distribute [  [IdList](Types#IdList)  ]  [NodeRanges](Types#NodeRanges)   [_Expr](Types#_Expr) 
-hash_distribute [ ]  [NodeRanges](Types#NodeRanges)   [_Expr](Types#_Expr) 
+
+hash_distribute [ ]  [NodeRanges](Types#NodeRanges)   [_Expr](Types#_Expr)
 
 hash_distribute|DESCBODY
 
@@ -776,7 +793,7 @@ in|PROTOTYPE
 ___
 ## index:
 
-index ID [  [IdList](Types#IdList)  ]  [_Expr](Types#_Expr) 
+index ID [  [IdList](Types#IdList)  ]  [_Expr](Types#_Expr)
 
 index|DESCBODY
 
@@ -866,7 +883,7 @@ join|PROTOTYPE
 ___
 ## keep:
 
-keep  [ [IdList](Types#IdList) A](Types# [IdList](Types#IdList) A) 
+keep  [ [IdList](Types#IdList) A](Types# [IdList](Types#IdList) A)
 
 keep|DESCBODY
 
@@ -884,7 +901,7 @@ keep  [ [IdList](Types#IdList) A](Types# [IdList](Types#IdList) A)
 ___
 ## local_compute:
 
-local_compute [  [ [IdList](Types#IdList) Plus](Types# [IdList](Types#IdList) Plus)  ] [  [ [AttrList](Types#AttrList) 3](Types# [AttrList](Types#AttrList) 3)  ]  [_Expr](Types#_Expr) 
+local_compute [  [ [IdList](Types#IdList) Plus](Types# [IdList](Types#IdList) Plus)  ] [  [ [AttrList](Types#AttrList) 3](Types# [AttrList](Types#AttrList) 3)  ]  [_Expr](Types#_Expr)
 
 local_compute|DESCBODY
 
@@ -903,7 +920,8 @@ ___
 ## local_dedupe:
 
 local_dedupe [  [ [IdList](Types#IdList) Plus](Types# [IdList](Types#IdList) Plus)  ]  [_Expr](Types#_Expr) 
-local_dedupe  [_Expr](Types#_Expr) 
+
+local_dedupe  [_Expr](Types#_Expr)
 
 local_dedupe|DESCBODY
 
@@ -923,7 +941,8 @@ ___
 ## local_group_sequence:
 
 [Hash_buckets](Types#Hash_buckets) local_group_sequence [  [ [AttrList](Types#AttrList) 2](Types# [AttrList](Types#AttrList) 2)  ] ID [  [ [IdList](Types#IdList) Plus](Types# [IdList](Types#IdList) Plus)  ]  [_Expr](Types#_Expr) 
-[Hash_buckets](Types#Hash_buckets) local_group_sequence [  [ [AttrList](Types#AttrList) 2](Types# [AttrList](Types#AttrList) 2)  ] ID [  [ [IdList](Types#IdList) Plus](Types# [IdList](Types#IdList) Plus)  ] [  [ [ [IdList](Types#IdList) S](Types# [IdList](Types#IdList) S) Ex](Types# [ [IdList](Types#IdList) S](Types# [IdList](Types#IdList) S) Ex)  ]  [_Expr](Types#_Expr) 
+
+[Hash_buckets](Types#Hash_buckets) local_group_sequence [  [ [AttrList](Types#AttrList) 2](Types# [AttrList](Types#AttrList) 2)  ] ID [  [ [IdList](Types#IdList) Plus](Types# [IdList](Types#IdList) Plus)  ] [  [ [ [IdList](Types#IdList) S](Types# [IdList](Types#IdList) S) Ex](Types# [ [IdList](Types#IdList) S](Types# [IdList](Types#IdList) S) Ex)  ]  [_Expr](Types#_Expr)
 
 local_group_sequence|DESCBODY
 
@@ -942,7 +961,7 @@ Prototype:
 ___
 ## local_index:
 
-local_index ID [  [IdList](Types#IdList)  ]  [_Expr](Types#_Expr) 
+local_index ID [  [IdList](Types#IdList)  ]  [_Expr](Types#_Expr)
 
 local_index|DESCBODY
 
@@ -996,7 +1015,7 @@ local_join_no_sort|PROTOTYPE
 ___
 ## local_lookup:
 
-local_lookup ID [  [IdList](Types#IdList)  ]  [_Expr](Types#_Expr) 
+local_lookup ID [  [IdList](Types#IdList)  ]  [_Expr](Types#_Expr)
 
 local_lookup|DESCBODY
 
@@ -1015,9 +1034,13 @@ ___
 ## local_print:
 
 local_print STRING_CONST Query
+
 local_print Query
+
 local_print COUNT Query
+
 local_print [  [SNC](Types#SNC)  , NUMBER_CONST ] Query
+
 local_print [  [SNC](Types#SNC)  , NUMBER_CONST ] STRING_CONST Query
 
 local_print|DESCBODY
@@ -1040,7 +1063,7 @@ local_print [  [SNC](Types#SNC)  , NUMBER_CONST ] STRING_CONST Query
 ___
 ## local_sort:
 
-local_sort [  [ [IdList](Types#IdList) S](Types# [IdList](Types#IdList) S)  ]  [_Expr](Types#_Expr) 
+local_sort [  [ [IdList](Types#IdList) S](Types# [IdList](Types#IdList) S)  ]  [_Expr](Types#_Expr)
 
 local_sort|DESCBODY
 
@@ -1058,7 +1081,7 @@ local_sort [  [ [IdList](Types#IdList) S](Types# [IdList](Types#IdList) S)  ]  [
 ___
 ## lookup:
 
-lookup ID [  [IdList](Types#IdList)  ]  [_Expr](Types#_Expr) 
+lookup ID [  [IdList](Types#IdList)  ]  [_Expr](Types#_Expr)
 
 lookup|DESCBODY
 
@@ -1149,7 +1172,8 @@ ___
 ## minimum_closure:
 
 minimum_closure  [_Expr](Types#_Expr) 
-minimum_closure [ NUMBER_CONST ]  [_Expr](Types#_Expr) 
+
+minimum_closure [ NUMBER_CONST ]  [_Expr](Types#_Expr)
 
 minimum_closure|DESCBODY
 
@@ -1241,6 +1265,7 @@ ___
 ## parallel:
 
 parallel PROJECT [  [ [AttrList](Types#AttrList) 2](Types# [AttrList](Types#AttrList) 2)  ] Expr
+
 parallel ID ID PROJECT [  [ [AttrList](Types#AttrList) 2](Types# [AttrList](Types#AttrList) 2)  ] Expr
 
 parallel|DESCBODY
@@ -1261,7 +1286,8 @@ ___
 ## parallel_group_sequence:
 
 [Hash_buckets](Types#Hash_buckets) parallel_group_sequence [  [ [AttrList](Types#AttrList) 2](Types# [AttrList](Types#AttrList) 2)  ] ID [  [ [IdList](Types#IdList) Plus](Types# [IdList](Types#IdList) Plus)  ]  [_Expr](Types#_Expr) 
-[Hash_buckets](Types#Hash_buckets) parallel_group_sequence [  [ [AttrList](Types#AttrList) 2](Types# [AttrList](Types#AttrList) 2)  ] ID [  [ [IdList](Types#IdList) Plus](Types# [IdList](Types#IdList) Plus)  ] [  [ [ [IdList](Types#IdList) S](Types# [IdList](Types#IdList) S) Ex](Types# [ [IdList](Types#IdList) S](Types# [IdList](Types#IdList) S) Ex)  ]  [_Expr](Types#_Expr) 
+
+[Hash_buckets](Types#Hash_buckets) parallel_group_sequence [  [ [AttrList](Types#AttrList) 2](Types# [AttrList](Types#AttrList) 2)  ] ID [  [ [IdList](Types#IdList) Plus](Types# [IdList](Types#IdList) Plus)  ] [  [ [ [IdList](Types#IdList) S](Types# [IdList](Types#IdList) S) Ex](Types# [ [IdList](Types#IdList) S](Types# [IdList](Types#IdList) S) Ex)  ]  [_Expr](Types#_Expr)
 
 parallel_group_sequence|DESCBODY
 
@@ -1299,11 +1325,17 @@ ___
 ## print:
 
 print Query
+
 print COUNT Query
+
 print STRING_CONST Query
+
 print STRING_CONST
+
 print [  [SNC](Types#SNC)  , NUMBER_CONST ] Query
+
 print [  [SNC](Types#SNC)  , NUMBER_CONST ] STRING_CONST Query
+
 print TIME
 
 print|DESCBODY
@@ -1346,7 +1378,7 @@ print_nl STRING_CONST
 ___
 ## print_stats:
 
-print_stats  [ID_T](Types#ID_T) 
+print_stats  [ID_T](Types#ID_T)
 
 print_stats|DESCBODY
 
@@ -1401,6 +1433,7 @@ ___
 ## record_number:
 
 record_number [ NUMBER_CONST ] Expr
+
 record_number [ NUMBER_CONST , NUMBER_CONST ] Expr
 
 record_number|DESCBODY
@@ -1457,6 +1490,7 @@ ___
 ## result:
 
 result  [ALIAS_ID](Types#ALIAS_ID)  STRING_CONST STRING_CONST Query
+
 result  [ALIAS_ID](Types#ALIAS_ID)  Query
 
 result|DESCBODY
@@ -1476,7 +1510,7 @@ result  [ALIAS_ID](Types#ALIAS_ID)  Query
 ___
 ## safe:
 
-safe  [ [IdList](Types#IdList) A](Types# [IdList](Types#IdList) A) 
+safe  [ [IdList](Types#IdList) A](Types# [IdList](Types#IdList) A)
 
 safe|DESCBODY
 
@@ -1567,7 +1601,9 @@ ___
 ## single_result:
 
 single_result  [ALIAS_ID](Types#ALIAS_ID)  STRING_CONST Query
+
 single_result  [ALIAS_ID](Types#ALIAS_ID)  STRING_CONST STRING_CONST Query
+
 single_result  [ALIAS_ID](Types#ALIAS_ID)  Query
 
 single_result|DESCBODY
@@ -1589,7 +1625,9 @@ ___
 ## single_result_to_all:
 
 single_result_to_all  [ALIAS_ID](Types#ALIAS_ID)  STRING_CONST Query
+
 single_result_to_all  [ALIAS_ID](Types#ALIAS_ID)  STRING_CONST STRING_CONST Query
+
 single_result_to_all  [ALIAS_ID](Types#ALIAS_ID)  Query
 
 single_result_to_all|DESCBODY
@@ -1610,7 +1648,7 @@ single_result_to_all  [ALIAS_ID](Types#ALIAS_ID)  Query
 ___
 ## sort:
 
-sort [  [ [IdList](Types#IdList) S](Types# [IdList](Types#IdList) S)  ]  [_Expr](Types#_Expr) 
+sort [  [ [IdList](Types#IdList) S](Types# [IdList](Types#IdList) S)  ]  [_Expr](Types#_Expr)
 
 sort|DESCBODY
 
@@ -1629,6 +1667,7 @@ ___
 ## split:
 
 split  [ALIAS_ID](Types#ALIAS_ID)   [Opt [StringConsts](Types#StringConsts) ](Types#Opt [StringConsts](Types#StringConsts) )  [  [Condition](Types#Condition)  ]  [ALIAS_ID](Types#ALIAS_ID)   [Opt [StringConsts](Types#StringConsts) ](Types#Opt [StringConsts](Types#StringConsts) )  Query
+
 split  [ALIAS_ID](Types#ALIAS_ID)   [Opt [StringConsts](Types#StringConsts) ](Types#Opt [StringConsts](Types#StringConsts) )  Query
 
 split|DESCBODY
@@ -1720,7 +1759,7 @@ tselect|PROTOTYPE
 ___
 ## type_check:
 
-type_check [  [TypeDef](Types#TypeDef)  , ID ]  [ID_T](Types#ID_T) 
+type_check [  [TypeDef](Types#TypeDef)  , ID ]  [ID_T](Types#ID_T)
 
 type_check|DESCBODY
 
@@ -1828,7 +1867,7 @@ union_end ID
 ___
 ## use:
 
-use  [StringConsts](Types#StringConsts) 
+use  [StringConsts](Types#StringConsts)
 
 use|DESCBODY
 
@@ -1847,7 +1886,9 @@ ___
 ## validate:
 
 validate Query = Query
+
 validate NUMBER_CONST = COUNT Query
+
 validate COUNT Query = COUNT Query
 
 validate|DESCBODY
